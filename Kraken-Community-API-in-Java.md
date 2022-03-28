@@ -47,7 +47,7 @@ NpcDefinition npc = CacheHelper.getNpc(1);
 ```java
 ObjectDefinition object = CacheHelper.getObject(1226);
 ```
-## Access Varbit Definitions
+## Varbit Definitions
 ```Java
 VarbitDefinition lumbridgeLodstoneUnlocked = CacheHelper.getVarbit(35);
 ```
@@ -63,4 +63,25 @@ RegionDefinition edgeVille = CacheHelper.getRegion(12342);
 ```java
 List<VarbitDefinition> varbits = CacheHelper.findVarbitsFor(4265);
 ```
+# World Methods
+```java
+import com.rshub.api.world.WorldHelper;
+```
+## Finding Closest Npc
+```java
+WorldNpc doris = WorldHelper.closestNpc(npc -> npc.getName().equalsIgnoreCase("Doris"));
+```
+## Finding Closest Object
+```java
+WorldObject stove = WorldHelper.closestObject(object -> object.getName().equalsIgnoreCase("Stove"));
+```
+## Finding Closest Ground Item
+```java
+WorldItem item = WorldHelper.closestGroundItem(i -> i.getName().equalsIgnoreCase("Abyssal Whip"));
+```
+## Finding Closest Player
+```java
+WorldPlayer bob = WorldHelper.closestPlayer(plr -> plr.getPlayer().getName().equalsIgnoreCase("Bob"));
+```
+
 
