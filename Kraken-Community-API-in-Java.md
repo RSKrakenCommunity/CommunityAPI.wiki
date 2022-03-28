@@ -2,7 +2,7 @@ Welcome to Kraken's Community API
 
 There are two kinds of plugins the Java Plugin and the Kotlin Plugin. The Kotlin plugin allows the developer to write code with the support of kotlin coroutines in mind.
 
-# Creating a Java Plugin:
+# Creating a Java Plugin
 ```java
 
 import com.rshub.api.plugin.JavaPlugin;
@@ -35,7 +35,32 @@ The CacheHelper class provides access to different RuneScape 3 definitions. Rune
 ```java
 import com.rshub.api.definitions.CacheHelper;
 ```
-## Access Item Definitions:
+## Item Definitions
 ```java
 ItemDefinition whip = CacheHelper.getItem(4151);
 ```
+## Npc Definitions
+```java
+NpcDefinition npc = CacheHelper.getNpc(1);
+```
+## Object Definitions
+```java
+ObjectDefinition object = CacheHelper.getObject(1226);
+```
+## Access Varbit Definitions
+```Java
+VarbitDefinition lumbridgeLodstoneUnlocked = CacheHelper.getVarbit(35);
+```
+## Inventory Definitions (Item Containers)
+```java
+InventoryDefinition playerInventory = CacheHelper.getInventory(93);
+```
+## Region Definitions
+```Java
+RegionDefinition edgeVille = CacheHelper.getRegion(12342);
+```
+## Finding Varbits Linked to Varps (ConVars)
+```java
+List<VarbitDefinition> varbits = CacheHelper.findVarbitsFor(4265);
+```
+
