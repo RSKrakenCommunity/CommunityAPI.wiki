@@ -83,5 +83,32 @@ WorldItem item = WorldHelper.closestGroundItem(i -> i.getName().equalsIgnoreCase
 ```java
 WorldPlayer bob = WorldHelper.closestPlayer(plr -> plr.getPlayer().getName().equalsIgnoreCase("Bob"));
 ```
+# Variable Methods (Varbits and ConVars)
+```java
+import com.rshub.api.variables.VariableHelper;
+import com.rshub.api.variables.Variable;
+import com.rshub.api.variables.impl.VariableBit;
+import com.rshub.api.variables.impl.VariablePlayer;
+```
+## Registering Variables
+VariableBit is Varbit
+VariablePlayer is ConVar
+```java
+VariableHelper.registerVariable("lodestone", "lumbridge", new VariableBit(35));
+```
+## Using Variables
+```java
+boolean isUnlocked = VariableHelper.getVariable("lodestone", "lumbridge") == 1;
+boolean isUnlocked2 = VariableHelper.getVariableByName("lodestone:lumbridge") == 1;
+```
+## Finding all variables for a given namespace
+```java
+Map<String, Variable> lodestoneVars = VariableHelper.getVariables("lodestone");
+Variable var = lodestoneVars.get("lumbridge");
+boolean isUnlocked3 = var.getValue() == 1;
+```
+
+
+
 
 
