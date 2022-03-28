@@ -107,6 +107,31 @@ Map<String, Variable> lodestoneVars = VariableHelper.getVariables("lodestone");
 Variable var = lodestoneVars.get("lumbridge");
 boolean isUnlocked3 = var.getValue() == 1;
 ```
+# Item Containers
+```java
+import com.rshub.api.containers.Inventory;
+import com.rshub.api.containers.InventoryHelper;
+```
+## Listening to changes on an item container
+```java
+Inventory bankContainer = InventoryHelper.getInventory(95);
+        bankContainer.addListener((integer, item, item2) -> {
+            //Listen to changes on this item container
+            return Unit.INSTANCE;
+        });
+```
+
+# Widgets
+```java
+import com.rshub.api.widgets.BankHelper;
+import com.rshub.api.widgets.WidgetHelper;
+```
+## Binding Item Containers to Widgets
+```java
+Inventory inv = InventoryHelper.getInventory(92);
+BindingHelper.bind(BankHelper.getBank(), inv);
+```
+
 
 
 
