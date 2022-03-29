@@ -58,28 +58,25 @@ To add accounts open up settings and go to the login tab. Input your username an
 
 
 * Heuristics:
-    - Fake Clicks:
-    - Supported:
+    - Fake Clicks: Random clicks and moves the mouse with given settings
     - Randomize World on Login: Selects a world at random between F2P,P2P.
-    - Reaction Delay:
-    - Efficiency Drain Per Minute:
-    - Examine Chance:
-    - Examine Delay:
-    - Examine Distance:
-    - Open Map Chance:
-    - Open Map Delay:
-    - Reset Compass Chance:
-    - Reset Compass Delay:
-    - Real Mis-Click Chance:
-    - Real Mis-Click Delay:
-    - Real Mis-Click Distance:
-    - Mis-Click While Moving Chance:
-    - Mis-Click While Moving (R) Chance:
-    - Mis-Click While Moving (L) Chance:
-    - Walk Min inaccuracy:
-    - Walk Max inaccuracy:
-    - Screen Walk Chance:
-    - Screen Walk Delay:
+    - Reaction Delay: Delay between menu actions
+    - Efficiency Drain Per Minute: 
+    - Examine Chance: Chance to examine surrounding players
+    - Examine Delay: Delay in examining surrounding players
+    - Examine Distance: The chance that the bot will examine surrounding players
+    - Open Map Chance: Chance to open a world map
+    - Open Map Delay: Delay in actually opening the world map
+    - Reset Compass Chance: Chance to reset the compass to north
+    - Reset Compass Delay: Delay when actually resetting compass to north
+    - Real Mis-Click Chance: Chance to misclick in-game
+    - Real Mis-Click Delay: Delay when misclick is triggered
+    - Real Mis-Click Distance: Distance in which the misclick takes place
+    - Mis-Click While Moving Chance: Mis-click while walking
+    - Mis-Click While Moving (R) Chance: Chance to misclick to the right while walking 
+    - Mis-Click While Moving (L) Chance: Chance to misclick to the left while walking
+    - Walk Min inaccuracy: Walking inaccuracy prevents clicking the same tiles while walking
+    - Walk Max inaccuracy: Walking inaccuracy prevents clicking the same tiles while walking
 
 ***
 
