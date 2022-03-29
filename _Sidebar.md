@@ -5,7 +5,7 @@
 
 <div class="Box-body wiki-custom-sidebar markdown-body">
                     <ul>
-<li><a href="https://github.com/RSKrakenCommunity/CommunityAPI/wiki#project-setup">Home</a></li>
+<li><a href="https://github.com/RSKrakenCommunity/CommunityAPI/wiki#project-setup">Getting Started</a></li>
 <li><a href="https://github.com/RSKrakenCommunity/CommunityAPI/wiki/Setting-up-Kraken-Bot">Setting up Kraken Bot</a></li>
 <li><a href="https://github.com/RSKrakenCommunity/CommunityAPI/wiki/Running-Kraken-on-Hyper-v">Running Kraken on Hyper v</a></li>
 <li><a href="https://github.com/RSKrakenCommunity/CommunityAPI/wiki/Kraken-Community-ImGui-in-Java">Kraken Community ImGui in Java</a></li>
