@@ -1,5 +1,5 @@
+# CommunityAPI
 
-<a href="https://rskrakencommunity.github.io/KrakenCommunityPages"><img src="https://i.imgur.com/5782Yvc.png"></a>
 
 <div class="Box-body wiki-custom-sidebar markdown-body">
                     <ul>
@@ -10,5 +10,11 @@
 <li><a href="https://github.com/RSKrakenCommunity/CommunityAPI/wiki/Kraken-Community-API-in-Java">Kraken Community API in Java</a></li>
 
 </ul>
+
+***
+
+<a href="https://rskrakencommunity.github.io/KrakenCommunityPages"><img src="https://i.imgur.com/5782Yvc.png"></a>
+
+
 
              
