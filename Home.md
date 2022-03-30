@@ -52,9 +52,9 @@ rootProject.name = 'GroovyKrakenExample'
 ### Kotlin Script
 ```kotlin
 plugins {
-    ...
+    //other plugins
     id("kraken.community.plugin")
-    ...
+    //other plugins
 }
 ```
 ### Groovy Script
@@ -107,17 +107,17 @@ kraken {
 ## Kotlin Script
 ```kotlin
 kraken {
-    ...
+    //Other configurations
     setSDNPlugin(true)
-    ...
+    //Other configurations
 }
 ```
 ## Groovy Script
 ```Groovy
 kraken {
-    ...
+    //Other configurations
     setSDNPlugin(true)
-    ...
+    //Other configurations
 }
 ```
 
