@@ -1,3 +1,11 @@
+<div align="center">
+
+  ![Alt Text](https://i.imgur.com/0ckQLhU.png)
+ ![Alt Text](https://i.imgur.com/F7FXc6M.png)
+
+</div>
+
+
 Welcome to Kraken's Community API
 
 There are two kinds of plugins the Java Plugin and the Kotlin Plugin. The Kotlin plugin allows the developer to write code with the support of kotlin coroutines in mind.
