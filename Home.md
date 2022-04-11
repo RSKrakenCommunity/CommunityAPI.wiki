@@ -1,3 +1,9 @@
+<div align="center">
+
+  ![Alt Text](https://i.imgur.com/0ckQLhU.png)
+ ![Alt Text](https://i.imgur.com/F7FXc6M.png)
+
+</div>
 # Project Setup
 
 Kraken Community uses Gradle as a dependency framework. The Kraken Community has developed a Gradle plugin to ease the development of Kraken Scripts.
