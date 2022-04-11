@@ -1,5 +1,10 @@
 <div id="top"></div>
+<div align="center">
 
+  ![Alt Text](https://i.imgur.com/0ckQLhU.png)
+ ![Alt Text](https://i.imgur.com/F7FXc6M.png)
+
+</div>
 # Downloads
 
 Download the <a href="https://rskraken.dev/download"><strong> Kraken Bot</strong></a> from the kraken website.
