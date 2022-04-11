@@ -1,5 +1,10 @@
 <div id="top"></div>
+<div align="center">
 
+  ![Alt Text](https://i.imgur.com/0ckQLhU.png)
+ ![Alt Text](https://i.imgur.com/F7FXc6M.png)
+
+</div>
 ### Requirements
 
 Make sure to update your graphics driver and windows before starting this guide.
