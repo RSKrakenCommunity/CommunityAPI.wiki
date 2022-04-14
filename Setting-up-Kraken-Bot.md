@@ -10,6 +10,7 @@
 Download the <a href="https://rskraken.dev/download"><strong> Kraken Bot</strong></a> from the kraken website.
 
 Download <a href="https://javadl.oracle.com/webapps/download/AutoDL?BundleId=245807_df5ad55fdd604472a86a45a217032c7d"><strong> java jre.</strong></a>
+*note make sure your getting 64 bit java.
 
 # Setting up Kraken.
 First, you will need to download the files above and have them ready for this guide. Please remember where you saved these files.
@@ -27,6 +28,7 @@ You can skip this part if you have already set your JVM.dll path. Go to File the
 ![empty jvm.dll](https://i.imgur.com/5DARum4.png)
 
 We are going to fill this in with the jvm.dll location. jvm.dll Should be located at C:\Program Files\Java. Once you have gotten to this directory, you should find the version of JRE you have installed it should read out like "jre1.8.0_321". We will be going into \bin\server to find the jvm.dll. The full path is C:\Program Files\Java\jre1.8.0_321\bin\server. Copy the path and paste it into the jvm.dll field. Make sure to add \jvm.dll at the end of the directory.
+*note make sure your getting 64 bit java. C:\Program Files not C:\Program Files (x86)
 
 ![jvm.dll placement](https://i.imgur.com/UnafnRl.png)
 
@@ -112,6 +114,8 @@ The loader should now start the client and log in to your account.
     - Installed:
     - Supported:
     - Supported compatibility:
+
+Once ingame press INS to start your plugins and get to the bot settings window. 
 
 <!-- Jump to top button -->
 <p align="right">(<a href="#top">back to top</a>)</p>
