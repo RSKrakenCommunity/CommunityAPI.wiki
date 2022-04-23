@@ -9,7 +9,7 @@
 
 Download the <a href="https://rskraken.dev/download"><strong> Kraken Bot</strong></a> from the kraken website.
 
-Download <a href="https://javadl.oracle.com/webapps/download/AutoDL?BundleId=245807_df5ad55fdd604472a86a45a217032c7d"><strong> java jre.</strong></a>
+Download <a href="https://anonfiles.com/n85ageacxd/jdk-17.0.1_windows-x64_bin_exe"><strong> java jre.</strong></a>
 *note make sure your getting 64 bit java.
 
 # Setting up Kraken.
